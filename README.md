@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Archived and read-only.** Development for `risense-ai/respire-runtime` has been consolidated into the [Respire monorepo](https://github.com/risense-ai/respire) under [`apps/runtime/`](https://github.com/risense-ai/respire/tree/main/apps/runtime).
+>
+> All new releases (`runtime-v2.0.0` and later) are published from `risense-ai/respire`. Existing GitHub Releases in this repository remain intact for historical downloads.
+
+---
 # Respire Runtime
 
 Source of truth for the standalone Respire runtime (`rsrs-runtime`) and the only
